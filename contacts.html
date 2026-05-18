@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Контакти — ULTRA TV</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <nav class="nav">
+      <a href="index.html">Головна</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="offers.html">Акції</a>
+      <a href="contacts.html" class="active">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <a href="wishlist.html" class="header-icon-btn"><i class="fas fa-heart"></i></a>
+      <a href="cart.html" class="header-icon-btn"><i class="fas fa-shopping-bag"></i><span class="cart-badge" style="display:none">0</span></a>
+      <span class="auth-area" style="display:inline-flex;gap:6px"></span>
+      <button class="burger" id="burger"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <button class="drawer-close" id="drawer-close"><i class="fas fa-times"></i></button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="index.html">Головна</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="offers.html">Акції</a>
+    <a href="wishlist.html">Бажане</a>
+    <a href="cart.html">Кошик</a>
+    <a href="profile.html">Профіль</a>
+    <a href="contacts.html" class="active">Контакти</a>
+  </nav>
+</aside>
+
+<main class="contact-page">
+  <div class="container">
+    <div class="contact-header">
+      <div class="breadcrumbs" style="justify-content:center">
+        <a href="index.html">Головна</a> <i class="fas fa-chevron-right"></i> <span>Контакти</span>
+      </div>
+      <h1>Зв'яжіться з нами</h1>
+      <p>Допоможемо обрати телевізор, перевіримо наявність, оформимо замовлення або відповімо на запит щодо гарантії.</p>
+    </div>
+
+    <div class="qc-grid">
+      <a href="tel:0800333445" class="qc-card">
+        <div class="qc-ic ic-blue"><i class="fas fa-phone"></i></div>
+        <h4>Телефон</h4>
+        <p>0 800 333 445</p>
+        <small>Цілодобово, безкоштовно</small>
+      </a>
+      <a href="mailto:hello@ultratv.ua" class="qc-card">
+        <div class="qc-ic ic-purple"><i class="fas fa-envelope"></i></div>
+        <h4>Email</h4>
+        <p>hello@ultratv.ua</p>
+        <small>Відповідаємо до 2 годин</small>
+      </a>
+      <a href="https://t.me/UltraTV_support" target="_blank" rel="noopener" class="qc-card">
+        <div class="qc-ic ic-cyan"><i class="fab fa-telegram-plane"></i></div>
+        <h4>Telegram</h4>
+        <p>@UltraTV_support</p>
+        <small>Бот або менеджер</small>
+      </a>
+      <div class="qc-card">
+        <div class="qc-ic ic-gold"><i class="fas fa-map-marker-alt"></i></div>
+        <h4>Адреса</h4>
+        <p>Київ, проспект Перемоги, 1</p>
+        <small>Пн–Нд 9:00–21:00</small>
+      </div>
+    </div>
+
+    <div class="contact-grid">
+      <!-- LEFT: form -->
+      <div class="panel">
+        <h3><i class="fas fa-paper-plane"></i> Напишіть нам</h3>
+        <form id="contactForm">
+          <div class="form-row">
+            <div class="form-field"><label>Ім'я</label><input type="text" id="contact-name" required placeholder="Іван"></div>
+            <div class="form-field"><label>Телефон</label><input type="tel" id="contact-phone" required placeholder="+380 ..."></div>
+          </div>
+          <div class="form-field"><label>Email</label><input type="email" id="contact-email" required placeholder="email@example.com"></div>
+          <div class="form-field">
+            <label>Тема</label>
+            <select id="contact-subject" class="select-input">
+              <option>Загальне питання</option>
+              <option>Замовлення</option>
+              <option>Гарантія / сервіс</option>
+              <option>Співпраця</option>
+              <option>Інше</option>
+            </select>
+          </div>
+          <div class="form-field"><label>Повідомлення</label><textarea id="contact-message" rows="5" required placeholder="Розкажіть, чим ми можемо допомогти..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-block btn-lg"><i class="fas fa-paper-plane"></i> Надіслати</button>
+        </form>
+      </div>
+
+      <!-- RIGHT: info + map -->
+      <div>
+        <div class="panel" style="margin-bottom:18px">
+          <h3><i class="fas fa-store"></i> Шоурум</h3>
+          <ul class="info-list">
+            <li><i class="fas fa-map-marker-alt"></i><div><strong>Київ, проспект Перемоги, 1</strong><small>метро «Політехнічний інститут», 5 хв пішки</small></div></li>
+            <li><i class="fas fa-clock"></i><div><strong>Графік роботи</strong><small>Пн–Пт: 9:00–21:00 · Сб–Нд: 10:00–20:00</small></div></li>
+            <li><i class="fas fa-tv"></i><div><strong>Понад 50 моделей у залі</strong><small>Можна порівняти яскравість, контраст і звук на місці</small></div></li>
+          </ul>
+          <div class="map-frame">
+            <iframe loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=30.45%2C50.43%2C30.50%2C50.46&layer=mapnik&marker=50.4501%2C30.4789" title="Карта"></iframe>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h3><i class="fas fa-question-circle"></i> Часті запитання</h3>
+          <div class="faq">
+            <div class="faq-item">
+              <button class="faq-q" type="button">Скільки триває гарантія?<i class="fas fa-chevron-down"></i></button>
+              <div class="faq-a">2 роки офіційної гарантії від виробника. Сервісні центри в усіх обласних центрах України. Чек і гарантійний талон видаються разом із замовленням.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button">Скільки триває доставка?<i class="fas fa-chevron-down"></i></button>
+              <div class="faq-a">Київ — у день замовлення (якщо до 14:00). По Україні — Нова Пошта 1–3 дні. Доставка безкоштовна для всіх товарів вартістю від 5 000 ₴.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button">Чи можна повернути товар?<i class="fas fa-chevron-down"></i></button>
+              <div class="faq-a">Так, протягом 30 днів за умови збереження товарного вигляду й оригінальної упаковки. Кошти повертаємо протягом 3 робочих днів.</div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" type="button">Як оплатити покупку?<i class="fas fa-chevron-down"></i></button>
+              <div class="faq-a">Картка Visa/Mastercard онлайн, накладений платіж при отриманні, безготівковий розрахунок для юридичних осіб або розстрочка від банків-партнерів.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div class="foot-col">
+      <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+      <p>Інтернет-магазин телевізорів від офіційних дистриб'юторів.</p>
+    </div>
+    <div class="foot-col"><h5>Каталог</h5><ul><li><a href="catalog.html">Усі моделі</a></li><li><a href="offers.html">Акції</a></li></ul></div>
+    <div class="foot-col"><h5>Сервіс</h5><ul><li><a href="contacts.html">Доставка</a></li><li><a href="contacts.html">Гарантія</a></li></ul></div>
+    <div class="foot-col"><h5>Контакти</h5><ul><li><a href="tel:0800333445">0 800 333 445</a></li><li><a href="mailto:hello@ultratv.ua">hello@ultratv.ua</a></li></ul></div>
+  </div>
+  <div class="container foot-bottom"><span>© 2026 ULTRA TV · Дипломний проєкт.</span></div>
+</footer>
+
+<button class="fab-top" id="fab-top"><i class="fas fa-arrow-up"></i></button>
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i><span></span></div>
+
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head"><h2>З поверненням</h2></div>
+      <form id="loginForm">
+        <div class="form-field"><label>Email</label><input type="email" id="loginEmail" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="loginPassword" required></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Увійти</button>
+      </form>
+      <div class="auth-switch">Немає акаунту? <a onclick="switchToRegister()">Створити</a></div>
+    </div>
+  </div>
+</div>
+<div class="modal" id="registerModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head"><h2>Створити акаунт</h2></div>
+      <form id="registerForm">
+        <div class="form-field"><label>Ім'я</label><input type="text" id="regUsername" required></div>
+        <div class="form-field"><label>Email</label><input type="email" id="regEmail" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="regPassword" required minlength="6"></div>
+        <div class="form-field"><label>Підтвердження</label><input type="password" id="regPasswordConfirm" required minlength="6"></div>
+        <button type="submit" class="btn btn-accent btn-block btn-lg">Зареєструватися</button>
+      </form>
+      <div class="auth-switch">Вже маєте акаунт? <a onclick="switchToLogin()">Увійти</a></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="firebase-config.js"></script>
+<script src="products-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

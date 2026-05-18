@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Кошик — ULTRA TV</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <nav class="nav">
+      <a href="index.html">Головна</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="offers.html">Акції</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <a href="wishlist.html" class="header-icon-btn"><i class="fas fa-heart"></i></a>
+      <a href="cart.html" class="header-icon-btn" style="color:var(--primary)"><i class="fas fa-shopping-bag"></i><span class="cart-badge" style="display:none">0</span></a>
+      <span class="auth-area" style="display:inline-flex;gap:6px"></span>
+      <button class="burger" id="burger"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <button class="drawer-close" id="drawer-close"><i class="fas fa-times"></i></button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="index.html">Головна</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="offers.html">Акції</a>
+    <a href="wishlist.html">Бажане</a>
+    <a href="cart.html" class="active">Кошик</a>
+    <a href="profile.html">Профіль</a>
+    <a href="contacts.html">Контакти</a>
+  </nav>
+</aside>
+
+<main class="cart-page">
+  <div class="container">
+    <div class="breadcrumbs">
+      <a href="index.html">Головна</a> <i class="fas fa-chevron-right"></i> <span>Кошик</span>
+    </div>
+    <h1>Кошик</h1>
+    <p class="muted">Перевірте обрані товари перед оформленням.</p>
+
+    <!-- порожній стан -->
+    <div class="empty-state" id="cart-empty" style="display:none">
+      <i class="fas fa-shopping-bag big"></i>
+      <h2>Ваш кошик порожній</h2>
+      <p>Перегляньте каталог і додайте перші товари.</p>
+      <a class="btn btn-primary" href="catalog.html"><i class="fas fa-th"></i> До каталогу</a>
+    </div>
+
+    <div class="cart-layout" id="cart-content">
+      <div class="cart-items" id="cart-items"></div>
+
+      <aside class="cart-summary">
+        <h3>Сума замовлення</h3>
+        <div class="summary-row"><span>Товари</span><span class="tabular" id="items-price">0 грн</span></div>
+        <div class="summary-row"><span>Доставка</span><span class="text-success">Безкоштовно</span></div>
+        <div class="summary-row"><span>Знижка</span><span class="tabular" id="discount-amount">—</span></div>
+        <div class="summary-row total"><span>До сплати</span><strong class="tabular" id="total-price">0 грн</strong></div>
+
+        <div class="promo-block">
+          <div class="promo-label">Промокод</div>
+          <div class="promo-input-wrap">
+            <input type="text" id="promoInput" placeholder="ULTRA10 / DIPLOMA / OLED20">
+            <button id="applyPromo">Застосувати</button>
+          </div>
+          <div class="promo-hint">Спробуйте <code>DIPLOMA</code> — 15% знижки 🎓</div>
+        </div>
+
+        <button class="btn btn-accent btn-block btn-lg" id="open-checkout"><i class="fas fa-credit-card"></i> Оформити замовлення</button>
+        <a class="btn btn-soft btn-block" href="catalog.html" style="margin-top:8px"><i class="fas fa-arrow-left"></i> До каталогу</a>
+
+        <div class="trust-list">
+          <div><i class="fas fa-shield-alt" style="color:var(--gold)"></i> Гарантія 2 роки</div>
+          <div><i class="fas fa-truck" style="color:var(--green)"></i> Безкоштовна доставка</div>
+          <div><i class="fas fa-undo" style="color:var(--cyan)"></i> Повернення 30 днів</div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div class="foot-col">
+      <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+      <p>Інтернет-магазин телевізорів від офіційних дистриб'юторів.</p>
+    </div>
+    <div class="foot-col"><h5>Каталог</h5><ul><li><a href="catalog.html">Усі моделі</a></li><li><a href="offers.html">Акції</a></li></ul></div>
+    <div class="foot-col"><h5>Сервіс</h5><ul><li><a href="contacts.html">Доставка</a></li><li><a href="contacts.html">Гарантія</a></li></ul></div>
+    <div class="foot-col"><h5>Контакти</h5><ul><li><a href="tel:0800333445">0 800 333 445</a></li><li><a href="mailto:hello@ultratv.ua">hello@ultratv.ua</a></li></ul></div>
+  </div>
+  <div class="container foot-bottom"><span>© 2026 ULTRA TV · Дипломний проєкт.</span></div>
+</footer>
+
+<button class="fab-top" id="fab-top"><i class="fas fa-arrow-up"></i></button>
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i><span></span></div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal checkout-modal" id="checkoutModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="checkout-card">
+      <div class="checkout-head">
+        <h2><i class="fas fa-credit-card"></i> Оформлення замовлення</h2>
+        <div class="checkout-steps">
+          <div class="checkout-step active"><i class="fas fa-user"></i> Контакти</div>
+          <div class="checkout-step"><i class="fas fa-truck"></i> Доставка</div>
+          <div class="checkout-step"><i class="fas fa-check"></i> Готово</div>
+        </div>
+      </div>
+      <div class="checkout-body">
+        <!-- Step 1 -->
+        <section class="checkout-section active">
+          <form id="checkout-step1-form">
+            <div class="form-row">
+              <div class="form-field"><label>Ім'я</label><input id="co-firstName" required></div>
+              <div class="form-field"><label>Прізвище</label><input id="co-lastName" required></div>
+            </div>
+            <div class="form-row">
+              <div class="form-field"><label>Телефон</label><input id="co-phone" type="tel" placeholder="+380 ..." required></div>
+              <div class="form-field"><label>Email</label><input id="co-email" type="email" required></div>
+            </div>
+            <div class="form-field"><label>Місто</label><input id="co-city" placeholder="Київ" required></div>
+            <button type="submit" class="btn btn-primary btn-block btn-lg">Далі <i class="fas fa-arrow-right"></i></button>
+          </form>
+        </section>
+        <!-- Step 2 -->
+        <section class="checkout-section">
+          <div class="option-block">
+            <h4>Доставка</h4>
+            <div class="delivery-opt selected">
+              <div class="d-radio"></div>
+              <div><h4>Нова Пошта</h4><p>Відділення / поштомат · 1–3 дні</p></div>
+              <span class="d-price">Безкоштовно</span>
+            </div>
+            <div class="delivery-opt">
+              <div class="d-radio"></div>
+              <div><h4>Кур'єр додому</h4><p>В межах Києва · сьогодні чи завтра</p></div>
+              <span class="d-price">+299 ₴</span>
+            </div>
+            <div class="delivery-opt">
+              <div class="d-radio"></div>
+              <div><h4>Самовивіз</h4><p>Київ, проспект Перемоги, 1</p></div>
+              <span class="d-price">Безкоштовно</span>
+            </div>
+          </div>
+          <div class="option-block">
+            <h4>Оплата</h4>
+            <div class="pay-opt selected"><i class="fas fa-credit-card"></i><div><strong>Картка Visa / Mastercard</strong><span>Безпечний платіж онлайн</span></div></div>
+            <div class="pay-opt"><i class="fas fa-money-bill-wave"></i><div><strong>Накладений платіж</strong><span>Оплата при отриманні</span></div></div>
+            <div class="pay-opt"><i class="fas fa-university"></i><div><strong>Безготівковий розрахунок</strong><span>Для юридичних осіб</span></div></div>
+          </div>
+          <div class="form-field"><label>Коментар до замовлення</label><textarea id="co-comment" rows="2" placeholder="Необов'язково"></textarea></div>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <button class="btn btn-soft" onclick="gotoCheckoutStep(1)"><i class="fas fa-arrow-left"></i> Назад</button>
+            <button class="btn btn-accent" style="flex:1" onclick="confirmOrder()"><i class="fas fa-check"></i> Підтвердити</button>
+          </div>
+        </section>
+        <!-- Step 3 -->
+        <section class="checkout-section">
+          <div class="order-success">
+            <div class="success-icon"><i class="fas fa-check"></i></div>
+            <h2 style="font-size:24px;margin-bottom:8px">Дякуємо за замовлення!</h2>
+            <p class="muted">Номер замовлення: <strong id="order-number" class="tabular" style="color:var(--primary)">—</strong></p>
+            <p class="muted" style="margin-top:14px">Менеджер передзвонить протягом 30 хвилин для підтвердження.</p>
+            <a class="btn btn-primary" href="catalog.html" style="margin-top:18px"><i class="fas fa-th"></i> Продовжити покупки</a>
+          </div>
+        </section>
+      </div>
+      <div class="checkout-footer" id="checkout-footer">
+        <span class="muted">Сума</span>
+        <span>До сплати: <strong id="checkout-total" class="tabular">0 грн</strong></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- AUTH MODALS -->
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head"><h2>З поверненням</h2></div>
+      <form id="loginForm">
+        <div class="form-field"><label>Email</label><input type="email" id="loginEmail" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="loginPassword" required></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Увійти</button>
+      </form>
+      <div class="auth-switch">Немає акаунту? <a onclick="switchToRegister()">Створити</a></div>
+    </div>
+  </div>
+</div>
+<div class="modal" id="registerModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head"><h2>Створити акаунт</h2></div>
+      <form id="registerForm">
+        <div class="form-field"><label>Ім'я</label><input type="text" id="regUsername" required></div>
+        <div class="form-field"><label>Email</label><input type="email" id="regEmail" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="regPassword" required minlength="6"></div>
+        <div class="form-field"><label>Підтвердження</label><input type="password" id="regPasswordConfirm" required minlength="6"></div>
+        <button type="submit" class="btn btn-accent btn-block btn-lg">Зареєструватися</button>
+      </form>
+      <div class="auth-switch">Вже маєте акаунт? <a onclick="switchToLogin()">Увійти</a></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="firebase-config.js"></script>
+<script src="products-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

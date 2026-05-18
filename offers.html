@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Спецпропозиції — ULTRA TV</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <nav class="nav">
+      <a href="index.html">Головна</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="offers.html" class="active">Акції</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <a href="wishlist.html" class="header-icon-btn"><i class="fas fa-heart"></i></a>
+      <a href="cart.html" class="header-icon-btn"><i class="fas fa-shopping-bag"></i><span class="cart-badge" style="display:none">0</span></a>
+      <span class="auth-area" style="display:inline-flex;gap:6px"></span>
+      <button class="burger" id="burger"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <button class="drawer-close" id="drawer-close"><i class="fas fa-times"></i></button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="index.html">Головна</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="offers.html" class="active">Акції</a>
+    <a href="wishlist.html">Бажане</a>
+    <a href="cart.html">Кошик</a>
+    <a href="profile.html">Профіль</a>
+    <a href="contacts.html">Контакти</a>
+  </nav>
+</aside>
+
+<main class="offers-page">
+  <div class="container">
+    <div class="breadcrumbs">
+      <a href="index.html">Головна</a> <i class="fas fa-chevron-right"></i> <span>Акції</span>
+    </div>
+
+    <section class="promo-banner">
+      <span class="badge">⚡ ROZPRODAŻ ТИЖНЯ</span>
+      <h1>Знижки до <span>−30%</span></h1>
+      <p>Десятки моделей за дипломними цінами. Поспішіть, поки таймер не вийшов:</p>
+      <div class="countdown">
+        <div class="timer-cell"><h2 id="days">02</h2><span>днів</span></div>
+        <div class="timer-cell"><h2 id="hours">23</h2><span>годин</span></div>
+        <div class="timer-cell"><h2 id="minutes">59</h2><span>хвилин</span></div>
+        <div class="timer-cell"><h2 id="seconds">41</h2><span>секунд</span></div>
+      </div>
+    </section>
+
+    <section style="margin-top:36px">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Гарячі пропозиції</span>
+          <h2 class="section-title">Усі акційні товари</h2>
+        </div>
+      </div>
+      <div class="products-grid" id="offers-grid">
+        <div class="loader-box"><i class="fas fa-spinner fa-spin"></i> Завантажуємо акції…</div>
+      </div>
+    </section>
+
+    <!-- INFO STRIP -->
+    <section style="margin-top:48px;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-xl);padding:36px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px">
+      <div style="display:flex;align-items:center;gap:14px">
+        <div class="benefit-ic ic-blue"><i class="fas fa-truck"></i></div>
+        <div>
+          <strong>Безкоштовна доставка</strong>
+          <div class="dim" style="font-size:13px">По всій Україні</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div class="benefit-ic ic-gold"><i class="fas fa-shield-alt"></i></div>
+        <div>
+          <strong>Гарантія 2 роки</strong>
+          <div class="dim" style="font-size:13px">На всі моделі</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div class="benefit-ic ic-green"><i class="fas fa-undo"></i></div>
+        <div>
+          <strong>Повернення 30 днів</strong>
+          <div class="dim" style="font-size:13px">Без зайвих питань</div>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px">
+        <div class="benefit-ic ic-purple"><i class="fas fa-headset"></i></div>
+        <div>
+          <strong>Підтримка 24/7</strong>
+          <div class="dim" style="font-size:13px">0 800 333 44 55</div>
+        </div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div class="foot-col">
+      <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+      <p>Інтернет-магазин телевізорів від офіційних дистриб'юторів.</p>
+    </div>
+    <div class="foot-col"><h5>Каталог</h5><ul><li><a href="catalog.html">Усі моделі</a></li><li><a href="offers.html">Акції</a></li></ul></div>
+    <div class="foot-col"><h5>Сервіс</h5><ul><li><a href="contacts.html">Доставка</a></li><li><a href="contacts.html">Гарантія</a></li></ul></div>
+    <div class="foot-col"><h5>Контакти</h5><ul><li><a href="tel:0800333445">0 800 333 445</a></li></ul></div>
+  </div>
+  <div class="container foot-bottom"><span>© 2026 ULTRA TV · Дипломний проєкт.</span></div>
+</footer>
+
+<button class="fab-top" id="fab-top"><i class="fas fa-arrow-up"></i></button>
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i><span></span></div>
+
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head"><h2>З поверненням</h2></div>
+      <form id="loginForm">
+        <div class="form-field"><label>Email</label><input type="email" id="loginEmail" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="loginPassword" required></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Увійти</button>
+      </form>
+      <div class="auth-switch">Немає акаунту? <a onclick="switchToRegister()">Створити</a></div>
+    </div>
+  </div>
+</div>
+<div class="modal" id="registerModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head"><h2>Створити акаунт</h2></div>
+      <form id="registerForm">
+        <div class="form-field"><label>Ім'я</label><input type="text" id="regUsername" required></div>
+        <div class="form-field"><label>Email</label><input type="email" id="regEmail" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="regPassword" required minlength="6"></div>
+        <div class="form-field"><label>Підтвердження</label><input type="password" id="regPasswordConfirm" required minlength="6"></div>
+        <button type="submit" class="btn btn-accent btn-block btn-lg">Зареєструватися</button>
+      </form>
+      <div class="auth-switch">Вже маєте акаунт? <a onclick="switchToLogin()">Увійти</a></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="firebase-config.js"></script>
+<script src="products-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

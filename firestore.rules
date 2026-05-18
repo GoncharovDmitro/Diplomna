@@ -1,0 +1,45 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Каталог товарів — публічно для читання, запис тільки для авторизованих
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if request.auth != null;
+    }
+
+    // Кошик користувача — доступний тільки самому користувачу.
+    // Гостьовий кошик з ID `guest_*` доступний усім (для демо-цілей дипломного проєкту).
+    match /carts/{userId}/items/{itemId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId
+                          || userId.matches('^guest_.*');
+    }
+
+    // Замовлення: користувач може читати та створювати свої.
+    match /orders/{orderId} {
+      allow read:   if request.auth != null && request.auth.uid == resource.data.userId
+                     || resource.data.userId.matches('^guest_.*');
+      allow create: if (request.auth != null && request.auth.uid == request.resource.data.userId)
+                     || request.resource.data.userId.matches('^guest_.*');
+      allow update, delete: if false;
+    }
+
+    // Профіль користувача
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+
+    // Підписки на розсилку — будь-хто може створити, але не читати.
+    match /subscribers/{docId} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+
+    // Контактні запити
+    match /contacts/{docId} {
+      allow create: if true;
+      allow read, update, delete: if request.auth != null;
+    }
+  }
+}

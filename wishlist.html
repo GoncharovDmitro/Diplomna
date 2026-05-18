@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Бажане — ULTRA TV</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <nav class="nav">
+      <a href="index.html">Головна</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="offers.html">Акції</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <a href="wishlist.html" class="header-icon-btn" style="color:var(--red)"><i class="fas fa-heart"></i></a>
+      <a href="cart.html" class="header-icon-btn"><i class="fas fa-shopping-bag"></i><span class="cart-badge" style="display:none">0</span></a>
+      <span class="auth-area" style="display:inline-flex;gap:6px"></span>
+      <button class="burger" id="burger"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <button class="drawer-close" id="drawer-close"><i class="fas fa-times"></i></button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="index.html">Головна</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="offers.html">Акції</a>
+    <a href="wishlist.html" class="active">Бажане</a>
+    <a href="cart.html">Кошик</a>
+    <a href="profile.html">Профіль</a>
+    <a href="contacts.html">Контакти</a>
+  </nav>
+</aside>
+
+<main class="catalog-page">
+  <div class="container">
+    <div class="breadcrumbs">
+      <a href="index.html">Головна</a> <i class="fas fa-chevron-right"></i> <span>Бажане</span>
+    </div>
+    <div class="catalog-head">
+      <h1>Список бажаного</h1>
+      <p>Збережіть моделі, які подобаються, щоб повернутись пізніше.</p>
+    </div>
+
+    <div class="empty-state" id="wishlist-empty" style="display:none">
+      <i class="fas fa-heart big"></i>
+      <h2>Список порожній</h2>
+      <p>Натисніть <i class="fas fa-heart" style="color:var(--red)"></i> на картці товару, щоб зберегти його сюди.</p>
+      <a class="btn btn-primary" href="catalog.html"><i class="fas fa-th"></i> До каталогу</a>
+    </div>
+
+    <div id="wishlist-wrap">
+      <div class="products-grid" id="wishlist-grid"></div>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div class="foot-col">
+      <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+      <p>Інтернет-магазин телевізорів від офіційних дистриб'юторів.</p>
+    </div>
+    <div class="foot-col"><h5>Каталог</h5><ul><li><a href="catalog.html">Усі моделі</a></li></ul></div>
+    <div class="foot-col"><h5>Сервіс</h5><ul><li><a href="contacts.html">Підтримка</a></li></ul></div>
+    <div class="foot-col"><h5>Контакти</h5><ul><li><a href="tel:0800333445">0 800 333 445</a></li></ul></div>
+  </div>
+  <div class="container foot-bottom"><span>© 2026 ULTRA TV · Дипломний проєкт.</span></div>
+</footer>
+
+<button class="fab-top" id="fab-top"><i class="fas fa-arrow-up"></i></button>
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i><span></span></div>
+
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head"><h2>З поверненням</h2></div>
+      <form id="loginForm">
+        <div class="form-field"><label>Email</label><input type="email" id="loginEmail" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="loginPassword" required></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg">Увійти</button>
+      </form>
+      <div class="auth-switch">Немає акаунту? <a onclick="switchToRegister()">Створити</a></div>
+    </div>
+  </div>
+</div>
+<div class="modal" id="registerModal">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head"><h2>Створити акаунт</h2></div>
+      <form id="registerForm">
+        <div class="form-field"><label>Ім'я</label><input type="text" id="regUsername" required></div>
+        <div class="form-field"><label>Email</label><input type="email" id="regEmail" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="regPassword" required minlength="6"></div>
+        <div class="form-field"><label>Підтвердження</label><input type="password" id="regPasswordConfirm" required minlength="6"></div>
+        <button type="submit" class="btn btn-accent btn-block btn-lg">Зареєструватися</button>
+      </form>
+      <div class="auth-switch">Вже маєте акаунт? <a onclick="switchToLogin()">Увійти</a></div>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="firebase-config.js"></script>
+<script src="products-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

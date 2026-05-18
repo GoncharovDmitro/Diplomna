@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ULTRA TV — преміум телевізори в Україні</title>
+<meta name="description" content="Інтернет-магазин телевізорів Samsung, LG, Sony, Philips, Xiaomi. OLED, QLED, 4K та 8K моделі з безкоштовною доставкою по Україні.">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <nav class="nav">
+      <a href="index.html" class="active">Головна</a>
+      <a href="catalog.html">Каталог</a>
+      <a href="offers.html">Акції</a>
+      <a href="contacts.html">Контакти</a>
+    </nav>
+    <div class="header-actions">
+      <a href="wishlist.html" class="header-icon-btn" title="Бажане"><i class="fas fa-heart"></i></a>
+      <a href="cart.html" class="header-icon-btn" title="Кошик">
+        <i class="fas fa-shopping-bag"></i>
+        <span class="cart-badge" style="display:none">0</span>
+      </a>
+      <span class="auth-area" style="display:inline-flex;gap:6px"></span>
+      <button class="burger" id="burger" aria-label="Меню"><i class="fas fa-bars"></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- DRAWER (mobile) -->
+<div class="drawer-overlay" id="drawer-overlay"></div>
+<aside class="drawer" id="drawer">
+  <div class="drawer-head">
+    <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+    <button class="drawer-close" id="drawer-close" aria-label="Закрити"><i class="fas fa-times"></i></button>
+  </div>
+  <nav class="drawer-nav">
+    <a href="index.html" class="active">Головна</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="offers.html">Акції</a>
+    <a href="wishlist.html">Бажане</a>
+    <a href="cart.html">Кошик</a>
+    <a href="profile.html">Профіль</a>
+    <a href="contacts.html">Контакти</a>
+  </nav>
+  <div class="drawer-foot">
+    <a class="btn btn-soft" href="contacts.html"><i class="fas fa-phone"></i> 0 800 333 44 55</a>
+    <span class="dim" style="font-size:12px;text-align:center">© 2026 ULTRA TV · Дипломний проєкт</span>
+  </div>
+</aside>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Магазин телевізорів</span>
+      <h1>Великий екран. <span>Чесна ціна.</span></h1>
+      <p class="lead">Каталог OLED, QLED, Mini LED і 4K телевізорів від Samsung, LG, Sony, Philips та Xiaomi. Безкоштовна доставка по Україні, оплата при отриманні, гарантія 2 роки.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="catalog.html"><i class="fas fa-th"></i> До каталогу</a>
+        <a class="btn btn-ghost btn-lg" href="offers.html"><i class="fas fa-fire"></i> Акції тижня</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-num tabular" data-count="25">0</div><small>моделей у каталозі</small></div>
+        <div><div class="stat-num tabular" data-count="5">0</div><small>топ брендів</small></div>
+        <div><div class="stat-num tabular" data-count="8000">0</div><small>задоволених клієнтів</small></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <span class="hero-tag"><i class="fas fa-star"></i> Хіт продажу 2026</span>
+      <img src="pic/w1.webp" alt="Преміум телевізор">
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS STRIP -->
+<section class="brand-strip">
+  <ul class="container">
+    <li>SAMSUNG</li>
+    <li>LG</li>
+    <li>SONY</li>
+    <li>PHILIPS</li>
+    <li>XIAOMI</li>
+    <li>TOSHIBA</li>
+    <li>HISENSE</li>
+    <li>TCL</li>
+  </ul>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Категорії</span>
+        <h2 class="section-title">Підбір за технологією</h2>
+      </div>
+      <a class="btn btn-ghost" href="catalog.html">Весь каталог <i class="fas fa-arrow-right"></i></a>
+    </div>
+    <div class="cat-grid reveal">
+      <a class="cat-card big" href="catalog.html">
+        <img src="pic/1.webp" alt="OLED телевізори">
+        <div class="cat-body">
+          <h3>OLED & QD-OLED</h3>
+          <p>Ідеальний чорний, мільярд відтінків</p>
+          <span class="cat-link">Дивитись моделі <i class="fas fa-arrow-right"></i></span>
+        </div>
+      </a>
+      <a class="cat-card" href="catalog.html">
+        <img src="pic/q1.webp" alt="QLED">
+        <div class="cat-body"><h3>QLED 4K</h3><p>Квантові точки</p><span class="cat-link">Дивитись <i class="fas fa-arrow-right"></i></span></div>
+      </a>
+      <a class="cat-card" href="catalog.html">
+        <img src="pic/r1.webp" alt="8K">
+        <div class="cat-body"><h3>8K Neo QLED</h3><p>33 млн пікселів</p><span class="cat-link">Дивитись <i class="fas fa-arrow-right"></i></span></div>
+      </a>
+      <a class="cat-card" href="catalog.html">
+        <img src="pic/r2.webp" alt="Ambilight">
+        <div class="cat-body"><h3>Ambilight</h3><p>Підсвічування Philips</p><span class="cat-link">Дивитись <i class="fas fa-arrow-right"></i></span></div>
+      </a>
+      <a class="cat-card" href="catalog.html">
+        <img src="pic/q2.webp" alt="Бюджетні моделі">
+        <div class="cat-body"><h3>Бюджет до 25 000 ₴</h3><p>4K без переплати</p><span class="cat-link">Дивитись <i class="fas fa-arrow-right"></i></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <span class="eyebrow">Хіти продажів</span>
+        <h2 class="section-title">Найкращі моделі</h2>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="header-icon-btn" id="featured-prev"><i class="fas fa-chevron-left"></i></button>
+        <button class="header-icon-btn" id="featured-next"><i class="fas fa-chevron-right"></i></button>
+      </div>
+    </div>
+    <div class="products-row" id="featured-row">
+      <div class="loader-box"><i class="fas fa-spinner fa-spin"></i> Завантажуємо товари…</div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFITS -->
+<section class="section" style="background:var(--bg-soft)">
+  <div class="container">
+    <div class="section-header center">
+      <span class="eyebrow">Переваги</span>
+      <h2 class="section-title">Чому обирають ULTRA TV</h2>
+      <p class="section-desc">Працюємо безпосередньо з офіційними дистриб'юторами — без сірих поставок, з повноцінною гарантією та підтримкою українською.</p>
+    </div>
+    <div class="benefits reveal">
+      <div class="benefit"><div class="benefit-ic ic-blue"><i class="fas fa-truck"></i></div><h4>Безкоштовна доставка</h4><p>По всій Україні, від 1 до 3 днів. Самовивіз зі складу або кур'єр додому.</p></div>
+      <div class="benefit"><div class="benefit-ic ic-gold"><i class="fas fa-shield-alt"></i></div><h4>Офіційна гарантія</h4><p>Гарантія виробника 2 роки. Сервісні центри в усіх обласних центрах.</p></div>
+      <div class="benefit"><div class="benefit-ic ic-green"><i class="fas fa-undo"></i></div><h4>Повернення 30 днів</h4><p>Не сподобалось? Повернемо гроші протягом 30 днів без зайвих питань.</p></div>
+      <div class="benefit"><div class="benefit-ic ic-purple"><i class="fas fa-headset"></i></div><h4>Підтримка 24/7</h4><p>Допоможемо обрати модель, налаштувати Smart TV або підключити до соундбару.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section">
+  <div class="container">
+    <div class="section-header center">
+      <span class="eyebrow">Відгуки</span>
+      <h2 class="section-title">Що кажуть клієнти</h2>
+      <p class="section-desc">Понад 1 200 оцінок на сторонніх майданчиках — середня 4.8 з 5.</p>
+    </div>
+    <div class="reviews reveal">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Купив LG C3, привезли наступного дня. Повна офіційна гарантія, чек видали без проблем. Дуже задоволений якістю обслуговування».</p>
+        <div class="review-user"><div class="review-avatar">О</div><div><strong>Олександр К.</strong><small>Київ · LG OLED C3 55"</small></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-text">«Менеджер допоміг визначитися між Sony A80L і Samsung S95C, навіть розповів про різницю в обробці руху. Купила Sony — не пожаліла».</p>
+        <div class="review-user"><div class="review-avatar">К</div><div><strong>Катерина М.</strong><small>Львів · Sony Bravia XR A80L</small></div></div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★☆</div>
+        <p class="review-text">«Замовляв Xiaomi A2 для дачі. Ціна — найкраща в місті. Доставили в Полтаву за 2 дні, упаковка ідеальна».</p>
+        <div class="review-user"><div class="review-avatar">М</div><div><strong>Михайло Т.</strong><small>Полтава · Xiaomi Mi TV A2</small></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="newsletter reveal">
+      <div>
+        <h3>Дізнайтесь про знижки першими</h3>
+        <p>Раз на тиждень шлемо листівку з найкращими акціями та новинками. Без спаму, відписка в один клік.</p>
+      </div>
+      <form id="newsletterForm">
+        <input type="email" placeholder="email@example.com" required>
+        <button type="submit" class="btn btn-accent"><i class="fas fa-paper-plane"></i> Підписатись</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div class="foot-col">
+      <a href="index.html" class="logo"><span class="logo-mark"><i class="fas fa-bolt"></i></span>ULTRA<em>TV</em></a>
+      <p>Інтернет-магазин телевізорів від офіційних дистриб'юторів. Київ, проспект Перемоги, 1.</p>
+      <div class="foot-socials">
+        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="#" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+      </div>
+    </div>
+    <div class="foot-col">
+      <h5>Каталог</h5>
+      <ul>
+        <li><a href="catalog.html">OLED</a></li>
+        <li><a href="catalog.html">QLED 4K</a></li>
+        <li><a href="catalog.html">Neo QLED 8K</a></li>
+        <li><a href="catalog.html">Smart TV</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>Бренди</h5>
+      <ul>
+        <li><a href="catalog.html">Samsung</a></li>
+        <li><a href="catalog.html">LG</a></li>
+        <li><a href="catalog.html">Sony</a></li>
+        <li><a href="catalog.html">Philips</a></li>
+        <li><a href="catalog.html">Xiaomi</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>Сервіс</h5>
+      <ul>
+        <li><a href="contacts.html">Доставка</a></li>
+        <li><a href="contacts.html">Оплата</a></li>
+        <li><a href="contacts.html">Гарантія</a></li>
+        <li><a href="contacts.html">Повернення</a></li>
+      </ul>
+    </div>
+    <div class="foot-col">
+      <h5>Контакти</h5>
+      <ul>
+        <li><a href="tel:0800333445"><i class="fas fa-phone" style="margin-right:6px;color:var(--primary)"></i> 0 800 333 445</a></li>
+        <li><a href="mailto:hello@ultratv.ua"><i class="fas fa-envelope" style="margin-right:6px;color:var(--primary)"></i> hello@ultratv.ua</a></li>
+        <li><a href="contacts.html"><i class="fas fa-map-marker-alt" style="margin-right:6px;color:var(--primary)"></i> Київ, Україна</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container foot-bottom">
+    <span>© 2026 ULTRA TV · Дипломний проєкт.</span>
+    <div class="payment-icons">
+      <i class="fab fa-cc-visa" title="Visa"></i>
+      <i class="fab fa-cc-mastercard" title="MasterCard"></i>
+      <i class="fab fa-cc-apple-pay" title="Apple Pay"></i>
+      <i class="fab fa-google-pay" title="Google Pay"></i>
+    </div>
+  </div>
+</footer>
+
+<!-- FAB -->
+<button class="fab-top" id="fab-top" aria-label="Вгору"><i class="fas fa-arrow-up"></i></button>
+
+<!-- TOAST -->
+<div class="toast" id="toast"><i class="fas fa-check-circle"></i><span>Готово!</span></div>
+
+<!-- AUTH MODALS -->
+<div class="modal" id="loginModal" role="dialog" aria-labelledby="login-title">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close aria-label="Закрити"><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head">
+        <h2 id="login-title">З поверненням</h2>
+        <p>Увійдіть до свого облікового запису</p>
+      </div>
+      <form id="loginForm">
+        <div class="form-field"><label>Email</label><input type="email" id="loginEmail" placeholder="your@email.com" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="loginPassword" placeholder="••••••••" required></div>
+        <button type="submit" class="btn btn-primary btn-block btn-lg"><i class="fas fa-sign-in-alt"></i> Увійти</button>
+      </form>
+      <div class="auth-switch">Немає акаунту? <a onclick="switchToRegister()">Створити</a></div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="registerModal" role="dialog" aria-labelledby="reg-title">
+  <div class="modal-content">
+    <button class="modal-close" data-modal-close aria-label="Закрити"><i class="fas fa-times"></i></button>
+    <div class="auth-card">
+      <div class="auth-head">
+        <h2 id="reg-title">Створити акаунт</h2>
+        <p>Це займе менше хвилини</p>
+      </div>
+      <form id="registerForm">
+        <div class="form-field"><label>Ім'я</label><input type="text" id="regUsername" placeholder="Ваше ім'я" required></div>
+        <div class="form-field"><label>Email</label><input type="email" id="regEmail" placeholder="your@email.com" required></div>
+        <div class="form-field"><label>Пароль</label><input type="password" id="regPassword" placeholder="мінімум 6 символів" required minlength="6"></div>
+        <div class="form-field"><label>Підтвердження пароля</label><input type="password" id="regPasswordConfirm" placeholder="••••••••" required minlength="6"></div>
+        <button type="submit" class="btn btn-accent btn-block btn-lg"><i class="fas fa-user-plus"></i> Зареєструватися</button>
+      </form>
+      <div class="auth-switch">Вже маєте акаунт? <a onclick="switchToLogin()">Увійти</a></div>
+    </div>
+  </div>
+</div>
+
+<!-- SCRIPTS -->
+<script type="module" src="firebase-config.js"></script>
+<script src="products-data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
